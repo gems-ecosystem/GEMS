@@ -1,5 +1,7 @@
 # Security Policy
 
+This policy applies to every repository of the [gems-ecosystem](https://github.com/gems-ecosystem) organisation.
+
 ## Supported Versions
 
 TO BE CONFIRMED BY THE MAINTAINERS: the releases that receive security fixes.
@@ -10,7 +12,7 @@ Do not open a public issue or pull request for a security vulnerability.
 
 Report it privately through GitHub:
 
-1. Go to the [Security tab](https://github.com/gems-ecosystem/GEMS/security) of the repository.
+1. Go to the Security tab of the affected repository, or of the [GEMS repository](https://github.com/gems-ecosystem/GEMS/security) if you are not sure which one is affected.
 2. Click **Report a vulnerability**.
 3. Fill in the form.
 

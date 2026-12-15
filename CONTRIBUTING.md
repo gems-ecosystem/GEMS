@@ -12,6 +12,7 @@ The [developer guidelines](https://gems-energy.readthedocs.io/en/latest/support/
 | Code of the Python interpreter | [GemsPy](https://github.com/gems-ecosystem/GemsPy) |
 | Code of the PyPSA converter | [PyPSA-to-GEMS-Converter](https://github.com/gems-ecosystem/PyPSA-to-GEMS-Converter) |
 | Code of the Antares legacy converter | [AntaresLegacyModels-to-GEMS-Converter](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter) |
+| Code of the business view builder | [GEMS-ViewsBuilder](https://github.com/gems-ecosystem/GEMS-ViewsBuilder) |
 
 The code of the interpreter and of the converters is not in the GEMS repository. To contribute code, fork the repository that holds it.
 
