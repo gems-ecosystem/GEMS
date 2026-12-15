@@ -29,4 +29,7 @@ The report is visible only to you and to the maintainers of the repository until
 
 ## Response
 
-TO BE CONFIRMED BY THE MAINTAINERS: the time to acknowledge a report, and how a fix is released and announced.
+The maintainers handle reports on a best-effort basis.
+There is no guaranteed response time.
+
+TO BE CONFIRMED BY THE MAINTAINERS: how a fix is released and announced.
