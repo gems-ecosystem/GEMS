@@ -4,7 +4,9 @@ This policy applies to every repository of the [gems-ecosystem](https://github.c
 
 ## Supported Versions
 
-TO BE CONFIRMED BY THE MAINTAINERS: the releases that receive security fixes.
+The software of the gems-ecosystem repositories is still at an alpha stage of development and is to be used as is.
+No version is officially maintained.
+Below version 1.0, there is no support and no guarantee of backward compatibility, and any release can contain breaking changes.
 
 ## Reporting a Vulnerability
 
