@@ -76,7 +76,9 @@ Term length: TO BE CONFIRMED BY THE MAINTAINERS.
 ## Current leaders
 
 * Lead: TO BE CONFIRMED BY THE MAINTAINERS
-* Committers: TO BE CONFIRMED BY THE MAINTAINERS
+* Committers:
+  * Thomas BITTAR ([@tbittar](https://github.com/tbittar)), RTE
+  * Antoine OUSTRY ([@aoustry](https://github.com/aoustry)), RTE
 * Former committers: none
 
 ## Decisions and voting
