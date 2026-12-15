@@ -78,7 +78,9 @@ Term length: TO BE CONFIRMED BY THE MAINTAINERS.
 * Lead: TO BE CONFIRMED BY THE MAINTAINERS
 * Committers:
   * Thomas BITTAR ([@tbittar](https://github.com/tbittar)), RTE
+  * Sabera MAMODALY ([@sabmam](https://github.com/sabmam)), RTE
   * Antoine OUSTRY ([@aoustry](https://github.com/aoustry)), RTE
+  * Brandon SOONAYE ([@brdns](https://github.com/brdns)), Henix
 * Former committers: none
 
 ## Decisions and voting
