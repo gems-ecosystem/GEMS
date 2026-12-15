@@ -14,7 +14,7 @@ The [developer guidelines](https://gems-energy.readthedocs.io/en/latest/support/
 | Code of the Antares legacy converter | [AntaresLegacyModels-to-GEMS-Converter](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter) |
 | Code of the business view builder | [GEMS-ViewsBuilder](https://github.com/gems-ecosystem/GEMS-ViewsBuilder) |
 
-The code of the interpreter and of the converters is not in the GEMS repository. To contribute code, fork the repository that holds it.
+The code of the interpreter, of the converters and of the view builder is not in the GEMS repository. To contribute code, fork the repository that holds it.
 
 To contribute to Antares Simulator, follow [its contributing guide](https://github.com/AntaresSimulatorTeam/Antares_Simulator/blob/develop/CONTRIBUTING.md).
 
