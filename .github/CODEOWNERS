@@ -2,9 +2,8 @@
 # changes the files they own.
 # https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 #
-# TO BE CONFIRMED BY THE MAINTAINERS: the GitHub logins or teams of the
-# code owners. Until a rule is added below, this file requests no reviewer.
-#
 # Example of rules, one path pattern followed by its owners:
 # *             @ORGANIZATION/TEAM
 # /libraries/   @LOGIN
+
+*   @gems-ecosystem/committers
