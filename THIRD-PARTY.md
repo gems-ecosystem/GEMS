@@ -19,7 +19,57 @@ The Python dependencies are installed by `uv` from `pyproject.toml` and `uv.lock
 | `doc/assets/1_logo_TU_delft.png` | TU Delft logo | `doc/home/users.md` | TU Delft | TO BE CONFIRMED BY THE MAINTAINERS |
 | `doc/assets/github-mark.svg` | GitHub mark | Not used | GitHub | [GitHub Logo Policy](https://docs.github.com/en/site-policy/other-site-policies/github-logo-policy) and [logo usage rules](https://brand.github.com/foundations/logo) |
 | `doc/assets/community.png`, `doc/assets/2_adequacy_scheme.png`, `doc/assets/Architecture_GEMS.png`, `doc/assets/Architecture_OOME.png`, `doc/assets/Gems_core_concepts.png`, `doc/assets/Core_concept_*.png` | Diagrams that embed icons and pictures (people, gears, a puzzle cube, a YAML file icon, industry pictograms). `Architecture_GEMS.png` also embeds the Antares Simulator logo | `README.md`, `doc/index.md`, `doc/home/key-principles.md`, `doc/overview/architecture.md`, `doc/getting-started/quick-start/adequacy-overview.md` | TO BE CONFIRMED BY THE MAINTAINERS | Origin of the embedded icons and pictures: TO BE CONFIRMED BY THE MAINTAINERS |
-| `doc/javascripts/mathjax.js` | MathJax configuration, same text as the snippet of the [Material for MkDocs documentation](https://squidfunk.github.io/mkdocs-material/reference/math/) | `mkdocs.yml` | Material for MkDocs author | [MIT](https://github.com/squidfunk/mkdocs-material/blob/master/LICENSE) |
-| `doc/examples/notebooks/tutorial-two-pypsa-eur/pypsa-eur/resources/networks/base_s_1_elec.nc` | Network file produced by the PyPSA-Eur workflow (its metadata names PyPSA-Eur `v2026.02.0`) | `doc/examples/notebooks/tutorial-two-pypsa-eur/tutorial_pypsa_eur_gemspy.ipynb`, `tests/e2e_tests/test_pypsa_eur_tutorial.py` | PyPSA-Eur authors and the providers of its input data | PyPSA-Eur [lists several licenses](https://pypsa-eur.readthedocs.io/en/latest/licenses/) and says that other terms apply to its input data. License of this file: TO BE CONFIRMED BY THE MAINTAINERS |
-| `doc/examples/notebooks/*/*.ipynb` (four notebooks) | Saved output cells with log text printed by HiGHS 1.15.1. The notebook of tutorial two also holds log lines of PyPSA and linopy | `doc/examples/` | HiGHS | The saved banner reads "Copyright (c) 2026 under MIT licence terms". See the [HiGHS license](https://github.com/ERGO-Code/HiGHS/blob/master/LICENSE.txt) |
+| `doc/javascripts/mathjax.js` | MathJax configuration, same text as the snippet of the [Material for MkDocs documentation](https://squidfunk.github.io/mkdocs-material/reference/math/) | `mkdocs.yml` | Material for MkDocs author | [MIT](https://github.com/squidfunk/mkdocs-material/blob/master/LICENSE), text below |
+| `doc/examples/notebooks/tutorial-two-pypsa-eur/pypsa-eur/resources/networks/base_s_1_elec.nc` | Network file produced by the PyPSA-Eur workflow (its metadata names PyPSA-Eur `v2026.02.0`) | `doc/examples/notebooks/tutorial-two-pypsa-eur/tutorial_pypsa_eur_local.ipynb`, `doc/examples/notebooks/tutorial-two-pypsa-eur/tutorial_pypsa_eur_colab.ipynb`, `tests/e2e_tests/test_pypsa_eur_tutorial.py` | PyPSA-Eur authors and the providers of its input data | PyPSA-Eur [lists several licenses](https://pypsa-eur.readthedocs.io/en/latest/licenses/) and says that other terms apply to its input data. License of this file: TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/examples/notebooks/*/*.ipynb` (four notebooks; `tutorial_pypsa_eur_colab.ipynb` has no saved output) | Saved output cells with log text printed by HiGHS 1.15.1. `tutorial_pypsa_eur_local.ipynb` also holds log lines of PyPSA and linopy | `doc/examples/` | HiGHS | The saved banner reads "Copyright (c) 2026 under MIT licence terms". See the [HiGHS license](https://github.com/ERGO-Code/HiGHS/blob/v1.15.1/LICENSE.txt), text below |
 | `settings/resources/study.ico` in `resources/Documentation_Examples/Hybrid_Study/` and in `doc/examples/notebooks/tutorial-four-antares-legacy/antares_legacy_study_for_converter_tutorial/`, and inside the two archives `resources/e2e_studies/antares_legacy_models/*/Antares-Simulator-*.zip` | Icon file of an Antares Simulator study folder | Study folders used by the documentation and the end-to-end tests | TO BE CONFIRMED BY THE MAINTAINERS | TO BE CONFIRMED BY THE MAINTAINERS |
+
+## MIT License (Material for MkDocs)
+
+```text
+Copyright (c) 2016-2025 Martin Donath <martin.donath@squidfunk.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to
+deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
+```
+
+## MIT License (HiGHS)
+
+```text
+MIT License
+
+Copyright (c) 2026 HiGHS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
