@@ -9,6 +9,16 @@ This document describes the governance proposed for the project.
 It follows the [repository recommendations](https://tac.lfenergy.org/best_practices/repo.html) and the [TSC FAQ](https://tac.lfenergy.org/process/tsc_faq.html) of the LF Energy Technical Advisory Council (TAC).
 Items that are not decided yet are marked `TO BE CONFIRMED BY THE MAINTAINERS`.
 
+## Scope
+
+This document applies to the five repositories of the [gems-ecosystem](https://github.com/gems-ecosystem) organisation:
+
+* [GEMS](https://github.com/gems-ecosystem/GEMS)
+* [GemsPy](https://github.com/gems-ecosystem/GemsPy)
+* [GEMS-ViewsBuilder](https://github.com/gems-ecosystem/GEMS-ViewsBuilder)
+* [PyPSA-to-GEMS-Converter](https://github.com/gems-ecosystem/PyPSA-to-GEMS-Converter)
+* [AntaresLegacyModels-to-GEMS-Converter](https://github.com/gems-ecosystem/AntaresLegacyModels-to-GEMS-Converter)
+
 Participation in the project is open to anyone and is not bound to corporate affiliation.
 
 ## Technical Charter
@@ -23,7 +33,7 @@ If this document and the charter disagree, the charter prevails.
 
 ### Contributor
 
-A contributor is anyone who proposes a change to the project: documentation, model libraries, examples.
+A contributor is anyone who proposes a change to the project: code, documentation, model libraries, examples.
 
 How to become a contributor:
 
@@ -35,7 +45,7 @@ There is no formal exit from this role.
 
 ### Committer
 
-A committer has write access to the repository.
+A committer has write access to these repositories.
 Write access is tied to this role: nobody gets write access without being a committer.
 
 Responsibilities:
