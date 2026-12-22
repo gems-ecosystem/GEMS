@@ -52,8 +52,6 @@ path = [
   "doc/assets/template_banner.svg",
   "doc/assets/tuto_invest_*.png",
   "doc/examples/notebooks/tutorial-one-unit-commitment/**",
-  "doc/examples/notebooks/tutorial-two-pypsa-eur/.dockerignore",
-  "doc/examples/notebooks/tutorial-two-pypsa-eur/docker-tuto-pypsa-gems/**",
   "doc/examples/notebooks/tutorial-three-investment/**",
   "doc/examples/notebooks/tutorial-four-antares-legacy/**",
   "libraries/*.md",

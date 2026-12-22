@@ -1,6 +1,7 @@
 Github identifiers of authors, in alphabetical order:
 
 aoustry
+dusanparipovic
 flomnes
 GuillaumeMaistre
 Juliette-Gerbaux
