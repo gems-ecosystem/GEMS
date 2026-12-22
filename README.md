@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./doc/assets/gemsV2.png" alt="GEMS Logo" width="800"/>
+<img src="./doc/assets/gems-logo.svg" alt="GEMS Logo" width="800"/>
 
 <a href="https://github.com/AntaresSimulatorTeam/GEMS/releases/latest"><img src="https://img.shields.io/github/v/release/AntaresSimulatorTeam/GEMS?label=version" alt="Version"/></a>
 <a href="https://opensource.org/licenses/MPL-2.0"><img src="https://img.shields.io/badge/License-MPL%202.0-brightgreen.svg" alt="License: MPL 2.0"/></a>
