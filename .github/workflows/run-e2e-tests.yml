@@ -29,6 +29,9 @@ on:
         description: 'Outcome of the E2E test run (success or failure)'
         value: ${{ jobs.e2e.outputs.test_outcome }}
 
+permissions:
+  contents: read
+
 jobs:
   e2e:
     name: E2E Tests (Antares v${{ inputs.antares_version }})
