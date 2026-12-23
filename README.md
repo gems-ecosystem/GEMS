@@ -70,7 +70,7 @@ The [User Guide](https://gems-energy.readthedocs.io/en/latest/user-guide/introdu
 
 # Contributing
 
-Contributions are welcome. The [contribution guide](doc/support/contributing.md) explains how to propose a change.
+Contributions are welcome. The [contribution guide](CONTRIBUTING.md) explains how to propose a change.
 
 # Support
 
