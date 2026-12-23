@@ -71,6 +71,8 @@ Sign off a commit with `-s`:
 git commit -s
 ```
 
+A coding agent does not sign off its commits. The person who submits them is their author, signs them off and answers for their content. This rule is TO BE CONFIRMED BY THE MAINTAINERS.
+
 To correct the author of your last commit and sign it off:
 
 ```bash
