@@ -14,8 +14,9 @@ version = 1
 
 # Files without a license header: formats without comments, documentation,
 # study data, and files that must stay byte-identical to a tracked checksum.
-# Not listed, on purpose: the third-party logos in doc/assets/ and the
-# PyPSA-Eur network under doc/examples/notebooks/tutorial-two-pypsa-eur/pypsa-eur/.
+# Not listed, on purpose: the files of THIRD-PARTY.md other than the notebooks.
+# They have a third-party license, or their origin or terms of use are still to
+# be confirmed.
 [[annotations]]
 path = [
   ".gitignore",
@@ -35,17 +36,13 @@ path = [
   "doc/assets/*.drawio",
   "doc/assets/0_*",
   "doc/assets/1_Scheme_classical_OOME.png",
-  "doc/assets/2_*",
+  "doc/assets/2_QSE*",
+  "doc/assets/2_Scheme_*",
   "doc/assets/3_*",
-  "doc/assets/4_*",
-  "doc/assets/5_antares_sim_logo.webp",
+  "doc/assets/4_hybrid_study_scheme.*",
   "doc/assets/6_*",
-  "doc/assets/Architecture_*.png",
   "doc/assets/Context_Gems_Example_Model.png",
-  "doc/assets/Core_concept_*.png",
-  "doc/assets/Gems_core_concepts.png",
   "doc/assets/architectural_overview.png",
-  "doc/assets/community.png",
   "doc/assets/domains.png",
   "doc/assets/gems-logo.svg",
   "doc/assets/gemsV2.png",
@@ -53,11 +50,19 @@ path = [
   "doc/assets/tuto_invest_*.png",
   "doc/examples/notebooks/tutorial-one-unit-commitment/**",
   "doc/examples/notebooks/tutorial-three-investment/**",
-  "doc/examples/notebooks/tutorial-four-antares-legacy/**",
+  "doc/examples/notebooks/tutorial-four-antares-legacy/**.antares",
+  "doc/examples/notebooks/tutorial-four-antares-legacy/**.dat",
+  "doc/examples/notebooks/tutorial-four-antares-legacy/**.ini",
+  "doc/examples/notebooks/tutorial-four-antares-legacy/**.txt",
   "libraries/*.md",
   "libraries/*.sha256",
   "libraries/basic_models_library.yml",
-  "resources/**",
+  "resources/**.antares",
+  "resources/**.csv",
+  "resources/**.dat",
+  "resources/**.ini",
+  "resources/**.txt",
+  "resources/**.yml",
   "tests/**/__init__.py",
 ]
 SPDX-FileCopyrightText = "Copyright (c) 2025, RTE (https://www.rte-france.com)"
