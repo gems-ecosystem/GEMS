@@ -43,14 +43,38 @@ To contribute to Antares Simulator, follow [its contributing guide](https://gith
 - Put a new library as a `.yml` file in the `libraries` folder.
 - Test the library with at least one example study, and add this study to the `resources` folder.
 
+## Review
+
+A pull request is merged when the CI checks pass and a committer has approved it. A committer can also ask for changes or close it. If the discussion does not lead to an agreement, the committers decide.
+
+The roles, the decisions and the votes are described in the `GOVERNANCE.md` file at the root of the GEMS repository.
+
+## License
+
+Contributions are made under the license of the repository, the Mozilla Public License 2.0, in its `LICENSE` file.
+
+Every new source file starts with a license header that contains `SPDX-License-Identifier: MPL-2.0`. Copy the header of another file of the repository.
+
 ## Developer Certificate of Origin
 
 Every commit must be signed off. The `Signed-off-by` line gives the name and email of the commit author. It states that you agree to the [Developer Certificate of Origin](https://developercertificate.org/).
+
+Sign off with your real name: the name people in the community know you by, not an anonymous ID. Git takes it from your settings:
+
+```bash
+git config user.name "Your Name"
+```
 
 Sign off a commit with `-s`:
 
 ```bash
 git commit -s
+```
+
+To correct the author of your last commit and sign it off:
+
+```bash
+git commit --amend --reset-author -s
 ```
 
 To sign off the commits already on your branch, rebase it, then push it again with `git push --force-with-lease`:
