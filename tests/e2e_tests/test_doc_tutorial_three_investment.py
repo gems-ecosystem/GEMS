@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 # This test validates the investment tutorial (tutorial 3) against hardcoded
 # reference values extracted from a pre-executed tutorial-invest.ipynotebook.
