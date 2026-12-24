@@ -322,7 +322,7 @@ All repositories follow **Semantic Versioning** (`MAJOR.MINOR.PATCH`). The `vers
 
 | Check | GEMS | PyPSA Converter | AntaresLegacy Converter | GemsPy |
 |---|---|---|---|---|
-| CI trigger | PRs only | Every push + PRs | Every push + PRs | Every push + PRs |
+| CI trigger | PRs only | PRs + push to `main` | PRs + push to `main` | PRs + push to `main` |
 | Python version | 3.11 | 3.11 | 3.12 | 3.11 |
 | Package manager | `uv` | `uv` | `uv` | `uv` |
 | Formatter | `ruff format` | `ruff format` | `black` | `black` |
