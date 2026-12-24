@@ -23,8 +23,6 @@ Participation in the project is open to anyone and is not bound to corporate aff
 
 ## Technical Charter
 
-Technical Charter: TO BE CONFIRMED BY THE MAINTAINERS.
-
 The charter is not copied in this repository.
 This section will link to it once it is approved.
 If this document and the charter disagree, the charter prevails.
@@ -85,7 +83,10 @@ Term length: TO BE CONFIRMED BY THE MAINTAINERS.
 
 ## Current leaders
 
-* Lead: TO BE CONFIRMED BY THE MAINTAINERS
+* Leads:
+  * Thomas BITTAR ([@tbittar](https://github.com/tbittar)), RTE
+  * Sabera MAMODALY ([@sabmam](https://github.com/sabmam)), RTE
+  * Antoine OUSTRY ([@aoustry](https://github.com/aoustry)), RTE
 * Committers:
   * Thomas BITTAR ([@tbittar](https://github.com/tbittar)), RTE
   * Sabera MAMODALY ([@sabmam](https://github.com/sabmam)), RTE
@@ -105,8 +106,6 @@ If the committers cannot agree, the question is put to a vote:
 * The vote takes place in a GitHub issue or pull request, or in a TSC meeting. In that case the result is written in the meeting notes.
 
 Adding or removing a committer always requires a vote, recorded in a pull request.
-
-Quorum: TO BE CONFIRMED BY THE MAINTAINERS. It is defined in the Technical Charter.
 
 ## TSC meetings
 
