@@ -8,4 +8,4 @@ It applies to everyone who takes part in the project: in issues, pull requests, 
 
 GEMS is not hosted by LF Projects, LLC. Reports about GEMS go to the project maintainers, not to the contacts named in that document.
 
-Contact: TO BE CONFIRMED BY THE MAINTAINERS.
+Contact: <gems-ecosystem@rte-france.com>

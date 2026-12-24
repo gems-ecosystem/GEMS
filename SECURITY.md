@@ -26,6 +26,8 @@ Include:
 
 The report is visible only to you and to the maintainers of the repository until an advisory is published.
 
+If you cannot use the GitHub form, write to <gems-ecosystem-cybersecurity@rte-france.com> with the same information.
+
 ## Response
 
 The maintainers handle reports on a best-effort basis.
