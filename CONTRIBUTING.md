@@ -53,7 +53,13 @@ The roles, the decisions and the votes are described in the `GOVERNANCE.md` file
 
 Contributions are made under the license of the repository, the Mozilla Public License 2.0, in its `LICENSE` file.
 
-Every new source file starts with a license header that contains `SPDX-License-Identifier: MPL-2.0`. Copy the header of another file of the repository.
+Every new source file starts with the MPL-2.0 license header. Copy the header of another file of the repository.
+
+Every file needs a license and a copyright holder, in its header or in `REUSE.toml`. Check it before you open a pull request:
+
+```bash
+uvx reuse lint
+```
 
 ## Developer Certificate of Origin
 
@@ -83,14 +89,6 @@ To sign off the commits already on your branch, rebase it, then push it again wi
 
 ```bash
 git rebase --signoff origin/main
-```
-
-## License Information
-
-Every file needs a license and a copyright holder, in its header or in `REUSE.toml`. Check it before you open a pull request:
-
-```bash
-uvx reuse lint
 ```
 
 ## Security
