@@ -8,7 +8,7 @@
 #
 # SPDX-License-Identifier: MPL-2.0
 #
-# This file is part of the Antares project.
+# This file is part of the GEMS Ecosystem project.
 
 # This test runs the documentation the first tutorial notebook "Unit Commitment"
 # It checks that the objective values match those in the pre-executed notebook.
