@@ -59,6 +59,14 @@ To sign off the commits already on your branch, rebase it, then push it again wi
 git rebase --signoff origin/main
 ```
 
+## License Information
+
+Every file needs a license and a copyright holder, in its header or in `REUSE.toml`. Check it before you open a pull request:
+
+```bash
+uvx reuse lint
+```
+
 ## Security
 
 Do not report a security vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/security/policy), in the `SECURITY.md` file at the root of the GEMS repository.
