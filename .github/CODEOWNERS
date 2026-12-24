@@ -1,0 +1,9 @@
+# Code owners: GitHub requests their review on every pull request that
+# changes the files they own.
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# Example of rules, one path pattern followed by its owners:
+# *             @ORGANIZATION/TEAM
+# /libraries/   @LOGIN
+
+*   @gems-ecosystem/committers
