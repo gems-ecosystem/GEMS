@@ -77,6 +77,8 @@ Contributions are welcome. The [contribution guide](CONTRIBUTING.md) explains ho
 Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GEMS/issues) of this repository.
 Issues that concern an interpreter or a converter go to the tracker of that project, listed on the [contact page](doc/support/contact.md). The [FAQ](doc/support/faq.md) answers common questions.
 
+General contact: <gems-ecosystem@rte-france.com>
+
 Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
 
 # Releases
