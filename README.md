@@ -83,7 +83,7 @@ Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
 
 # Releases
 
-Published versions are listed on the [releases page](https://github.com/gems-ecosystem/GEMS/releases). Changes are described in the [release notes](doc/home/release-notes.md).
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/GEMS/releases). Changes are described in the [release notes](doc/home/release-notes.md).
 
 # License
 
